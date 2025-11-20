@@ -1,0 +1,32 @@
+body {
+    background-color: rgb(255,238,202);
+    font-family: sans-serif;
+    padding: 20px;
+}
+
+#logo {
+    width: auto;
+    height: 100px;
+}
+
+#title {
+    color: rgb(82,52,22);
+}
+
+.result {
+    background-color: rgb(226,184,137);
+    border: 1.5px solid rgb(79,50,20);
+    border-radius: 10px;
+    padding: 10px;
+    margin-bottom: 15px;
+}
+
+.result a {
+    font-weight: bold;
+    color: white;
+    text-decoration: none;
+}
+
+.result a:hover {
+    text-decoration: underline;
+}

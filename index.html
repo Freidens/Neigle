@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Neigle</title>
+    <link rel="stylesheet" href="landing_page_style.css">
+</head>
+<body>
+    <div class="whole_screen">
+        <div class="main_box-parent">
+            <div class="assistant_box">
+                <img id="logo" src="images/neigle.png">
+                <div class="inner_box-child">
+                    <form action="">
+                        <div class="username">
+                            <label for="user_username">Username:</label>
+                            <input type="text" id="user_username" name="userName" placeholder="Enter your username">
+                        </div>
+                        <div class="password">
+                            <label for="user_password">Password:</label>
+                            <input type="password" id="user_password" name="userPassword" placeholder="Enter your password">
+                        </div>
+                        <button id="login_submit_button" onclick="login(event)">Login</button>
+                    </form>
+                    <div id="loginMessage"></div>
+                    <a href="signup_page.html" class="signup_page_link">Don't have an account? Click here</a>
+                </div>
+            </div>
+        </div>
+        <div class="background">
+            
+        </div>
+    </div>
+    <script src="landing_page.js"></script>
+</body>
+</html>
